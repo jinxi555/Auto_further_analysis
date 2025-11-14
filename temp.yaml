@@ -1,0 +1,9 @@
+
+seurat_sub: ''
+output: 'reference_celltype'
+assay: 'RNA'
+singleR_rds:
+reduct2:
+species:
+annolevel:
+run: singleR
